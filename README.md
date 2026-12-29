@@ -82,6 +82,6 @@ On my laptop a systemd user timer starts `run_daily.sh`.
 
 Public pages only, no logins, and pauses between pages. I checked each site's robots.txt and looked for terms that forbid scraping before adding it. The scraped data itself isn't in this repo.
 
-## Who wrote what
+## About this project
 
-I'm Kapil, a BCA student from India. I built this to learn real-world scraping, with Claude Code as my coding partner. I wrote the first version of the Redmove scraper, the Preston Baker scraper, and the first version of the Google Sheet upload with its separate tabs and the duplicate check. Claude Code wrote the comparison, then finished the project with me: Playwright for Redmove, the shared error handling, the tests, the other two sites and most of the AI summary.
+I'm Kapil, a BCA student from India. I created this project with Claude Code's assistance. I chose the idea, decided what it should do and what comes next, and wrote the first versions of the scrapers for the first two sites, the Google Sheet upload and the duplicate check.
