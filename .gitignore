@@ -16,3 +16,4 @@ errors.log
 # private notes and old code
 CLAUDE.md
 old_versions/
+groq_key.txt

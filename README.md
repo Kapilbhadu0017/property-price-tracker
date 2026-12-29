@@ -14,6 +14,12 @@ Real rows from the change log, December 2026:
 | 2026-12-13 | STATUS | Anthea Drive, York, YO31 | Sold STC | For Sale |
 | 2026-12-23 | PRICE DROP | HD5 Portfolio, Huddersfield, West Yorkshire, HD5 | 1100000 | 900000 |
 
+The AI summary for 29 December 2026:
+
+> Redmove removed its £325,000 listing on Layerthorpe, York (YO31). Linley & Simpson reduced the price of Magellan House, Armouries Way, Leeds (LS10) from £200,000 to £190,000.
+
+The LLM only gets the list of changes, and it's told to use only those facts and never to call a removed listing "sold".
+
 ## How it works
 
 ```
@@ -34,7 +40,8 @@ The rest is shared:
 - `common.py`: retries, checks, saving, error reports
 - `compare.py`: compares two snapshots
 - `sheet_changes.py`: fills the Google Sheet
-- `run_daily.sh`: runs everything in order
+- `daily_summary.py`: sends the day's changes to an LLM (Groq API) and prints a 2-3 sentence summary
+- `run_daily.sh`: runs the scrapers and the Sheet upload in order
 - `test_errors.py`: breaks things on purpose and checks the report
 
 ## What happens when something breaks
@@ -67,6 +74,8 @@ For the Google Sheet:
 3. Put the Sheet's ID in `~/.config/property-scraper/sheet_id.txt`.
 4. Run `python sheet_changes.py`, or `./run_daily.sh` for everything.
 
+For the AI summary, save a Groq API key as `~/.config/property-scraper/groq_key.txt` and run `python daily_summary.py`.
+
 On my laptop a systemd user timer starts `run_daily.sh`.
 
 ## Rules it follows
@@ -75,4 +84,4 @@ Public pages only, no logins, and pauses between pages. I checked each site's ro
 
 ## Who wrote what
 
-I'm Kapil, a BCA student from India. I built this to learn real-world scraping, with Claude Code as my coding partner. I wrote the first version of the Redmove scraper, the Preston Baker scraper, and the first version of the Google Sheet upload with its separate tabs and the duplicate check. Claude Code wrote the comparison, then finished the project with me: Playwright for Redmove, the shared error handling, the tests and the other two sites.
+I'm Kapil, a BCA student from India. I built this to learn real-world scraping, with Claude Code as my coding partner. I wrote the first version of the Redmove scraper, the Preston Baker scraper, and the first version of the Google Sheet upload with its separate tabs and the duplicate check. Claude Code wrote the comparison, then finished the project with me: Playwright for Redmove, the shared error handling, the tests, the other two sites and most of the AI summary.
