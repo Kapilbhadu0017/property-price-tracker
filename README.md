@@ -75,4 +75,4 @@ Public pages only, no logins, and pauses between pages. I checked each site's ro
 
 ## Who wrote what
 
-I'm Kapil, a BCA student from India. I built this to learn real-world scraping, with Claude Code as my coding partner. I wrote the Preston Baker parser, the duplicate check and the first version of the Redmove scraper, which was then rewritten for Playwright with Claude Code. Claude Code wrote the comparison, the shared error handling, the tests and the other two sites.
+I'm Kapil, a BCA student from India. I built this to learn real-world scraping, with Claude Code as my coding partner. I wrote the first version of the Redmove scraper, the Preston Baker scraper, and the first version of the Google Sheet upload with its separate tabs and the duplicate check. Claude Code wrote the comparison, then finished the project with me: Playwright for Redmove, the shared error handling, the tests and the other two sites.
