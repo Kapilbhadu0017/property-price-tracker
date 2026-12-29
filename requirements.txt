@@ -1,0 +1,4 @@
+beautifulsoup4==4.15.0
+gspread==6.2.1
+playwright==1.65.3
+requests==2.34.2

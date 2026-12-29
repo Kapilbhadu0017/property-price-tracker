@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+# secrets never live in this repo, but just in case:
+*service_account*.json
+*.pem
+.env
+sheet_id.txt
+
+# output of the daily runs (stays on my laptop)
+data*/
+test_data/
+health*.csv
+errors.log
+*.tmp
+
+# private notes and old code
+CLAUDE.md
+old_versions/
